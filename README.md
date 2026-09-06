@@ -6,6 +6,8 @@ These are Vaquill's own authored resources, the same ones that power [Vaquill](h
 
 > **Disclaimer.** General US-commercial reference, not legal advice. Verify anything jurisdiction-specific with counsel. See [DISCLAIMER.md](DISCLAIMER.md).
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/GQtnwxf8nQ)
+
 ## Prompts
 
 Ready-to-use prompts for working with a legal AI assistant, the same starter prompts that ship inside Vaquill. See [prompts/](prompts/).
@@ -90,3 +92,7 @@ See [us-legal-toolkit/](us-legal-toolkit/).
 ## License
 
 Licensed under [CC BY 4.0](LICENSE). Use freely, including commercially, with attribution to Vaquill.
+
+## Community
+
+Questions, ideas, or want to contribute? Join the Vaquill community on [Discord](https://discord.gg/GQtnwxf8nQ).
